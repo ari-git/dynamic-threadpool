@@ -23,6 +23,11 @@
 
         <dependency>
             <groupId>io.dynamic-threadpool</groupId>
+            <artifactId>dynamic-threadpool-console</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>io.dynamic-threadpool</groupId>
             <artifactId>dynamic-threadpool-registry</artifactId>
         </dependency>
     </dependencies>
