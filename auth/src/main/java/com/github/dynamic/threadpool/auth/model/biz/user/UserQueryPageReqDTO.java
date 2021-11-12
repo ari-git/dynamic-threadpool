@@ -12,8 +12,9 @@ import lombok.Data;
 @Data
 public class UserQueryPageReqDTO extends Page {
 
-    public UserQueryPageReqDTO(long current, long size) {
-        super(current, size);
-    }
+    /**
+     * userName
+     */
+    private String userName;
 
 }
